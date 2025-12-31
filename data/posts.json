@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "title": "Getting started with Next.js",
+    "content": "Next.js combines React with server rendering and static generation."
+  },
+  {
+    "id": 2,
+    "title": "Rendering Strategies",
+    "content": "SSR, SSG, ISR and CSR each have trade-offs. Choose per page."
+  },
+  {
+    "id": 3,
+    "title": "App Router vs Pages Router",
+    "content": "App Router introduces Server Components; Pages Router uses familiar data-fetch functions."
+  },
+  {
+    "id": 4,
+    "title": "Optimization Essentials",
+    "content": "Use next/image, next/font, and Script to improve Core Web Vitals."
+  },
+  {
+    "id": 5,
+    "title": "Deploying to Vercel",
+    "content": "Vercel offers a zero-config deployment workflow for Next.js apps."
+  }
+]
